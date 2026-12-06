@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kebijakan Privasi — Kas Lokal</title>
+    <meta
+      name="description"
+      content="Kebijakan privasi aplikasi Kas Lokal: pencatatan keuangan lokal-first untuk Android."
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #0f172a;
+        --muted: #475569;
+        --line: #e2e8f0;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --accent: #0f766e;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+      }
+      main {
+        width: min(44rem, calc(100% - 2rem));
+        margin: 2rem auto 3rem;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 1rem;
+        padding: 1.5rem 1.35rem 2rem;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+      }
+      h1 {
+        margin: 0 0 0.35rem;
+        font-size: 1.55rem;
+        letter-spacing: -0.02em;
+        line-height: 1.25;
+      }
+      .meta {
+        margin: 0 0 1.25rem;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+      .note {
+        margin: 0 0 1.5rem;
+        padding: 0.85rem 0.95rem;
+        border-radius: 0.75rem;
+        background: #f0fdfa;
+        border: 1px solid rgba(15, 118, 110, 0.2);
+        color: #334155;
+        font-size: 0.9rem;
+      }
+      h2 {
+        margin: 1.5rem 0 0.5rem;
+        font-size: 1.05rem;
+        color: var(--accent);
+      }
+      p,
+      li {
+        color: #1e293b;
+        font-size: 0.95rem;
+      }
+      p {
+        margin: 0.4rem 0;
+      }
+      ul {
+        margin: 0.35rem 0 0;
+        padding-left: 1.2rem;
+      }
+      li {
+        margin: 0.25rem 0;
+      }
+      a {
+        color: var(--accent);
+        font-weight: 650;
+      }
+      footer {
+        margin-top: 2rem;
+        padding-top: 1rem;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Kebijakan Privasi — Kas Lokal</h1>
+      <p class="meta"><strong>Diperbarui:</strong> 6 Desember 2026</p>
+      <p class="note">
+        Teks lengkap yang sama tersedia di dalam aplikasi (onboarding &amp; menu Atur).
+        Gunakan URL halaman ini sebagai Privacy Policy di Google Play Console jika diperlukan.
+      </p>
+
+      <p>
+        Kas Lokal (“kami”, “aplikasi”) adalah aplikasi pencatatan keuangan lokal-first untuk
+        Android.
+      </p>
+
+      <h2>1. Ringkasan</h2>
+      <ul>
+        <li>Kami tidak mengoperasikan server backend untuk menyimpan data keuangan Anda.</li>
+        <li>Aplikasi tidak membaca notifikasi perangkat, SMS, atau OTP.</li>
+        <li>
+          Sinkronisasi otomatis dilakukan melalui IMAP ke kotak email yang Anda konfigurasi sendiri.
+        </li>
+      </ul>
+
+      <h2>2. Data yang diproses di perangkat</h2>
+      <ul>
+        <li>
+          Kredensial IMAP (email &amp; app password) disimpan terenkripsi di perangkat (Android
+          Keystore / EncryptedSharedPreferences).
+        </li>
+        <li>
+          Isi email yang relevan dengan aturan transaksi dapat diparsing di perangkat untuk
+          mengekstrak nominal, tipe, dan keterangan.
+        </li>
+        <li>Transaksi, kategori, dompet, dan aturan disimpan di database lokal perangkat.</li>
+        <li>
+          Email yang terdeteksi sebagai OTP / kode verifikasi diabaikan dan tidak disimpan sebagai
+          transaksi.
+        </li>
+      </ul>
+
+      <h2>3. Data yang tidak kami kumpulkan</h2>
+      <ul>
+        <li>Kami tidak memiliki akun cloud Kas Lokal.</li>
+        <li>Kami tidak mengirim data keuangan atau kredensial ke server milik pengembang.</li>
+        <li>Cadangan JSON hanya dibuat jika Anda mengekspor secara manual.</li>
+      </ul>
+
+      <h2>4. Izin</h2>
+      <ul>
+        <li>INTERNET — untuk koneksi IMAP ke penyedia email Anda.</li>
+        <li>Izin WorkManager standar sistem — untuk sync berkala saat perangkat online.</li>
+        <li>Aplikasi tidak meminta akses Notification Listener.</li>
+      </ul>
+
+      <h2>5. Kontrol Anda</h2>
+      <ul>
+        <li>Nonaktifkan sync kapan saja.</li>
+        <li>Hapus akun IMAP dari aplikasi.</li>
+        <li>Edit/hapus transaksi.</li>
+        <li>Ekspor atau impor cadangan lokal.</li>
+      </ul>
+
+      <h2>6. Keamanan</h2>
+      <ul>
+        <li>Gunakan App Password, bukan kata sandi utama akun.</li>
+        <li>Jaga kunci layar perangkat.</li>
+      </ul>
+
+      <h2>7. Anak-anak</h2>
+      <p>Aplikasi tidak ditujukan untuk anak di bawah 13 tahun.</p>
+
+      <h2>8. Perubahan</h2>
+      <p>
+        Kebijakan ini dapat diperbarui. Tanggal pembaruan tercantum di bagian atas.
+      </p>
+
+      <h2>9. Kontak</h2>
+      <p>
+        Untuk pertanyaan terkait privasi Kas Lokal, hubungi:
+        <a href="mailto:muhammadsmas998@gmail.com">muhammadsmas998@gmail.com</a>
+      </p>
+
+      <footer>
+        Kas Lokal · Kebijakan Privasi ·
+        <a href="/">masudeltamamy.com</a>
+      </footer>
+    </main>
+  </body>
+</html>
